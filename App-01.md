@@ -38,7 +38,7 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## UML Design
 ### Activity Diagram
-ConsoleAppProject/App01/flow chart.jpg
+![](ConsoleAppProject/App01/flow chart.jpg)
 
 ## Required Screen Shots
 ### Screen Shot 1 
