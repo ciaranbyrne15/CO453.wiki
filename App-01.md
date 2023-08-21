@@ -50,7 +50,7 @@ One Sample Conversion with valid data
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
-![](https://github.com/ciaranbyrne15/CO453/blob/master/ConsoleAppProject/App01/Screenshot%202.png)
+![](https://github.com/ciaranbyrne15/CO453/blob/master/ConsoleAppProject/App01/Screenshot2.png)
 
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
