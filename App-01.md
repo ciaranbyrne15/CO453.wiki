@@ -38,7 +38,7 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## UML Design
 ### Activity Diagram
-(https://github.com/ciaranbyrne15/CO453/blob/5e4f90086c75e9c04339f7f3661c256c455f00e9/ConsoleAppProject/App01/flow%20chart.jpg)*The student should add a Class diagram of their completed App01 here*
+ConsoleAppProject/App01/flow chart.jpg
 
 ## Required Screen Shots
 ### Screen Shot 1 
