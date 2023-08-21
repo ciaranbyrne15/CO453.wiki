@@ -57,7 +57,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 *Please replace this example console screen shot*    
 
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+C:\Users\rara2\OneDrive\Documents\GitHub\CO453\ConsoleAppProject\App02\Screenshot 2023-08-21 025249.png
 
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    
