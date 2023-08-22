@@ -33,14 +33,13 @@ The first version of this application will allow a tutor to enter a single mark 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
+![](https://github.com/ciaranbyrne15/CO453/blob/master/ConsoleAppProject/App03/ScreenshotApp3.png)
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Could be a more simple app if the grades printed before the system asks for how many grades the students got
+2. Instead of asking manually for each grade the system could calculate and save them to reference later with the grade profile
+3. Allow for more than 10 students to be entered
+4. Add the first class, upper second class etc.
